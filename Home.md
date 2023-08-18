@@ -1,5 +1,4 @@
-# Midjourney Commands and Prompts Cheatsheet Wiki 
-`08-08-23 thru present` `Midjourney Howto` `Commands` `Prompts` `Resources` `Project Management`
+# My Midjourney Wiki
 ---
 
 This wiki is to be used as a reference for beginner's who are struggling to learn MidJourney. As a beginner myself, I created the repository to better organize path to discovery of MidJourney and other GenAI tools that early adopters have begun to master. It is extremely difficult to stay organized when learning online, especially emerging technologies. You end up with 100's of tabs and with a migraine if you don't slow down and attempt to document what you have learned for the session/day, what you have created, and where you will be leaving the session to start fresh another time. 
@@ -11,7 +10,7 @@ This wiki is to be used as a reference for beginner's who are struggling to lear
 ---
 
 ### Table of Contents 
-### Midjourney Commands and Prompts Cheetsheet Project
+### My MidJourney Path
 | Repository Page | Description |
 | --- | --- |
 | [Readme](https://github.com/cbpoole/midjourney-commands-and-prompts-cheatsheet) | Map of Project|    
