@@ -23,9 +23,9 @@ This wiki is to be used as a reference for beginner's who are struggling to lear
 ## Project Management    
 | Topic | Description |    
 | --- | --- |    
-| Kids Book | Create a Kid's Book Series for Future Print Publishing |    
+| [Kids Book](https://github.com/cbpoole/midjourney-commands-and-prompts-cheatsheet/wiki/Kids-Books) | Create a Kid's Book Series for Future Print Publishing |    
 | Best Practices | A Guide and Outline for Creating a Children's Book |    
-| Spirit of Shiloh Series | Initial Book Series and Character Development |    
+| [Spirit of Shiloh Series](https://github.com/cbpoole/midjourney-commands-and-prompts-cheatsheet/wiki/Spirit-of-Shiloh) | Initial Book Series and Character Development |    
 | Characters of Spirit of Shiloh | Page with Descriptions and Prompts for Book Series |    
 | Original Midjourney Images | Examples of Works in Unenhanced Format |   
 | Enhanced Images | For Compiling Scenes in Prep for Adding Layers and Text to Finalize Pages |   
