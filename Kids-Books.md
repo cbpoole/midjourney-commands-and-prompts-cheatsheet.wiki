@@ -147,165 +147,165 @@ TKTKTKTKTK
 ## Plot:
 
 [ ] Intro:   
-    [ ] What is the Problem?
+    [ ] What is the Problem?    
         [ ] Lily is bored and restless.
         [ ] She wishes she could go on an adventure.
 
-[ ] Rising Action: 
-    [ ] Confronts the Problem.
-        [ ] Tne day, Lily meets a bird who tells her that she can fly.
+[ ] Rising Action:   
+    [ ] Confront the Problem.    
+        [ ] Lily meets a bird who tells her that she can fly.    
+        [ ] Lily decides she is going to learn to fly.    
+    
+[ ] Climax:    
+    [ ] Problem Solved:    
+        [ ] She has never flown before.
+            [ ] Dream Comes True. 
+                [ ] Lily is excited and scared at the same time.    
+                [ ] Lily takes a deep breath and jumps off the branch of a tree.    
+                [ ] She spreads her arms and flies!    
 
-[ ] Climax:
-    [ ] Problem Solved
-        [ ] Dream Comes True
-            [ ] Lily is excited and scared at the same time. 
-                [ ] She has never flown before.
-    [ ] Lily takes a deep breath and jumps off the branch of a tree.
-        [ ] She spreads her arms and flies!
+[ ] Falling Action:    
+    [ ]Results:    
+        [ ] Lily flies all over the forest.    
+        [ ] She sees amazing things, like a family of deer and a waterfall.    
+    [ ] Outcome:    
+        [ ] Lily has the time of her life.    
 
-[ ] Falling Action:
-    [ ]Results of Solving the Problem.
-        [ ] Lily flies all over the forest.
-        [ ] She sees amazing things, like a family of deer and a waterfall.
-        [ ] Lily has the time of her life.
-
-[ ] Conclusion:
-    [ ] End the story: 
-        [ ] With a neat finish, 
-        [ ] Possibly prepare for a new book.
-    [ ] At the end of the day, Lily flies back home.
-        [ ] She is tired, but she is also happy.
-        [ ] Lily knows that she can do anything she sets her mind to.
-
-[ ] Moral:
-    [ ] Lesson in the story. 
-        [ ] Anything is possible if you believe in yourself.
-        [ ] Be creative and have fun with it!
+[ ] Conclusion:   
+    [ ] End the story:    
+        [ ] Clean, neat finish.    
+            [ ] At the end of the day, Lily flies back home.     
+                [ ] She is tired, but she is also happy.      
+                    [ ] Lily knows that she can do anything she sets her mind to.
+        [ ] Elude to next book.
+            [ ] In the next adventure, Lily meets an octopus, and is eager to help him find his way home.    
+[ ] Moral:   
+    [ ] Lesson in the story.    
+        [ ] Anything is possible if you believe in yourself. 
+            [ ] Be creative and have fun with it!
 
 ---    
 
 ## Structure    
 
 [ ] Strong Opening:    
-- The first few pages of your book are crucial for grabbing the reader's attention. 
-    - Introduce your characters and setting. 
-    - Create a sense of mystery or suspense.
+    [ ] In the first few pages grabbing reader's attention is paramount.     
+        [ ] Introduce your characters and setting.
+        [ ] Create a sense of mystery or suspense.
 
 [ ] Flow:
-- Children have short attention spans. 
-- It's important to keep the story moving forward. 
-- There should be:
-    - Beginning, 
-    - Middle, & 
-    - End,
-    - Plenty of action and suspense.
+    [ ] Remember, Children have short attention spans.    
+        [ ] It's important to keep the story moving forward. 
+            [ ] Beginning,     
+            [ ] Middle
+            [ ] End    
+        [ ] Plenty of action & silly suspense
 
-[ ] Use vivid language and imagery.
-[ ] Children Love Imagination: 
-    [ ] Use Vivid language & 
-    [ ] High Quality Images & Imagery will bring your story to life.
+[ ] Use vivid language and imagery:    
+    [ ] Children Love Imagination    
+        [ ] Use Vivid language &    
+    [ ] High Quality Images & Imagery brings story to life
 
-[ ] Imagery: 
-    [ ] Describe:
-        [ ] Sights 
-        [ ] Sounds 
-        [ ] Smells 
+[ ] Imagery:     
+    [ ] Describe:      
+        [ ] Sights    
+        [ ] Sounds      
+        [ ] Smells     
         [ ] Textures    
-    [ ]Make characters come alive with:    
+    [ ]Make characters come alive with  
         [ ] Thoughts 
         [ ] Feelings
         [ ] Actions    
 
----
+---    
 
-Children's books should be fun to read. Add humor, adventure, and excitement to your story, and make sure your characters are relatable and likable.
-
----
-
-### Additional Tips:
-- Use repetition and rhyme to help children remember the story.
-- Keep the vocabulary simple and easy to understand.
-- Use illustrations to help bring the story to life.
-  - Get feedback from other children to make sure your story is engaging and fun.
+> Children's books should be fun to read. Add humor, adventure, and excitement to your story, and make sure your characters are relatable and likable.
 
 ---
 
-With a little planning and effort, you can write a children's book that will entertain and inspire young readers.
+### Additional Tips:    
+- Use repetition and rhyme to help children remember the story.     
+- Keep the vocabulary simple and easy to understand.    
+- Use illustrations to help bring the story to life.      
+- Get feedback from other children to make sure your story is engaging and fun.    
 
 ---
+
+> With a little planning and effort, you can write a children's book that will entertain and inspire young readers.
+
+---
+
+## How-to Plot a Storybook    
+
+> When plotting a children's book, you can follow the traditional outline of an inciting incident, a climax, and a resolution. You can also try breaking down the plot into steps: 
+
+[ ] Introduce the main character and the problem they face.    
+    [ ] Have the character try to solve the problem three times.    
+[ ] Create a climax where the character thinks the solution will never happen    
+    [ ] Provide the perfect solution 
+[ ] Try to include a surprise ending. 
+
+---    
+    
+### Effective Plot
+[ ] Think about logic.    
+    [ ] Explain logic to a 6 year old.    
+        [ ] A set of rules that help us understand and make sense of things.    
+        [ ]A game where we use our brains.    
+    [ ] Consider Cause & Effect:    
+        [ ] Ask children to predict    
+            [ ] Ask children to predict what will happen if they push a tower, for example        
+            [ ] Use the word "because"    
+                [ ] The word "because" help's children understand why something happen    
+    [ ] Ask Questions    
+        [ ] Have the character or narrator ask questions to help guide the audience (children) to understand what happened, what is going to happen, and ultimately why if happened.
 
 --- 
 
-## 3a. How-to Plot a Children's Storybook
-When plotting a children's book, you can follow the traditional outline of an inciting incident, a climax, and a resolution. You can also try breaking down the plot into steps: 
-
-- Introduce the main character and the problem they face.
-
-- Have the character try to solve the problem three times.
-
-- Create a climax where the character thinks the solution will never happen
-
-- Provide the perfect solution 
-
-- Try to include a surprise ending. 
+> The transitions from picture to picture and page to page should be logical and sequential. The plot should also be motivated by the main character's actions and illustrate the book's theme. You can also try looking around you for inspiration, such as your house, pets, or things your kids struggle with.
 
 ---
 
-### 3b. Effective Plot
-- Think about logic.
-  - Explain logic to a 6 year old.
-    - A set of rules that help us understand and make sense of things.
-    - A game where we use our brains.
-- Consider cause and effect.
-  - Ask children to predict
-    - Ask children to predict what will happen if they push a tower, for example.
-  - Use the word "because"
-    - The word "because" help's children understand why something happens.
-  -  Ask questions
-    - Have the character or narrator ask questions to help guide the audience (children) to understand what happened, what is going to happen, and ultimately why if happened.
+### Popular Themes
+[ ] Big Life Changes    
+[ ] Family    
+[ ] Friendship    
+[ ] Discovery (Learning)     
+[ ] Teamwork    
+[ ] Travel
+[ ] Feelings:
+    [ ] Empathy     
+    [ ] Anger    
+    [ ] Courage    
+    [ ] Suffering    
+    [ ] Bored    
+    [ ] School    
+    [ ] Imaginative    
+    
+### 5. Popular Scenes    
+[ ] Farm    
+[ ] Ocean    
+[ ] Pool  
+[ ] Jungle    
+[ ] Forest    
+[ ] Jungle    
+[ ] Neighborhood     
+[ ] Park / Playground    
+[ ] River     
+[ ] Lake    
+[ ] Beach    
+[ ] Home    
+[ ] Fort    
+[ ] Dreams
 
 --- 
 
-The transitions from picture to picture and page to page should be logical and sequential. The plot should also be motivated by the main character's actions and illustrate the book's theme. You can also try looking around you for inspiration, such as your house, pets, or things your kids struggle with.
-
----
-
-### 4. Popular Themes
-- Family
-- Friendship
-- Discovery (Learning)
-- Empathy
-- Anger
-- Courage
-- Suffering
-- Boredom
-- School
-- Imagination
-- Teamwork
-- Travel
-- Big Changes
-
-### 5. Popular Scenes
-- Farm
-- Ocean
-- Pool
-- Jungle
-- Forest
-- Jungle
-- Neighborhood
-- Park / Playground
-- River
-- Lake
-- Beach
-- Home
-- Fort
-- Dreams
-
---- 
-Helpful Links:
-- [Children's Book Generated With ChatGPT & Midjourney](https://80.lv/articles/children-s-book-generated-with-chatgpt-midjourney/ "GenAI as your co-creator! That's a when!!!")
+#### Helpful Links:    
+- [Children's Book Generated With ChatGPT & Midjourney](https://80.lv/articles/children-s-book-generated-with-chatgpt-midjourney/ "GenAI as your co-creator! That's a when!!!")    
 - [Children's Book Idea's](https://kindlepreneur.com/childrens-book-ideas/ "Great Guide to writing & publishing a Children's Book")
   
 ---
 
-- [Storyboard Template](https://docs.google.com/presentation/d/1j7jxXu40GxFyXzIWxCWiUiI1R_F3YHJerPzVBBdd2fg/edit?usp=sharing)
+#### Templates:    
+- [Storyboard Template](https://docs.google.com/presentation/d/1j7jxXu40GxFyXzIWxCWiUiI1R_F3YHJerPzVBBdd2fg/edit?usp=sharing)    
+
