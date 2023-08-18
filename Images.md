@@ -26,6 +26,22 @@ Prompt: `/imagine` Children's Book illustration of little girl character, multip
 
 ---    
 
+### Yeseka and Shiloh   
+
+![Yeseka and Shiloh](https://media.discordapp.net/attachments/1140352196924420117/1142232201895874651/anonymous_2_six_year_old_girlswalking_to_park_holding_hands_7a38dd5c-3cd0-4ddf-a3c9-95a8e551e8c4.png?width=1440&height=603)
+
+Description:    
+2 six year old girlswalking to park holding hands:: Cute+young+girl has long flowing dirty-blonde hair with coppertone complexion: Adorable+little+girl has long curly-brown hair with darker golden skin. Animation. Disney: Pixar cartoon style. Children's book illustration. --ar 2560:1080    
+
+---
+
+![Yeseka and Shiloh 2](https://media.discordapp.net/attachments/1140352196924420117/1142234530997076048/anonymous_2_six_year_old_girlswalking_to_park_holding_hands_3135e23e-601c-4894-9b22-8cadf760ba6b.png?width=1440&height=603)    
+
+Description:    
+2 six year old girlswalking to park holding hands:: Cute+young+girl has long flowing dirty-blonde hair with coppertone complexion: Adorable+little+girl has long curly-brown hair with darker golden skin. Animation. Disney: Pixar cartoon style. Children's book illustration. --ar 2560:1080 
+
+---
+
 ### I'm Gone Stay    
 
 
