@@ -1,5 +1,7 @@
 # Children's Book
+
 Step-by-Step Guide on How to Write a Kid's Book.
+
 ---
 | Book Series | Book Title | Volume |
 |---|---|---|    
@@ -7,150 +9,212 @@ Step-by-Step Guide on How to Write a Kid's Book.
 | Sea Swell Stories | Character Backstory | Lead-in to Volume 1    
 
 
-## 1. Come Up with an Idea. 
+## 1. The Big Idea 
     [ ] What is your story about?
+        [ ] Jump-to 
     [ ] What are the characters? 
+        [ ] Jump-to
     [ ] What is the setting?
-    [ ] Break down your story into scenes.
-    [ ] What are the major events in your story? How will you sequence them?
+        [ ] Break down your story into scenes.
+            [ ] Jump-to
+        [ ] What are the major events in your story? How will you sequence them?
+            [ ] Jump-to
+---
 
-## Create a Visuals For Each Scene or Page
+## Visuals
     [ ] Draw Pictures, 
-    [ ] Writing notes, 
-    [ ] Combination of Both.
+        [ ] Writing notes, 
+        [ ] Combination of Both
 
 --- 
 
-## Add Dialogue and Sound Effects.
-
-    [ ] What do the characters say? 
-    [ ] What sounds do they hear?
+## Dialogue & Sound Effects
+    [ ] Rhymes:
+        [ ] Introduction to Book 
+            [ ] Summarize book with a Poem
+    [ ] Conversational Dialogue: 
+        [ ] What do the characters say? 
+            [ ] Alliteration
+                [ ] Jokes
+                [ ] Encouragement        
+        [ ] What sounds do they hear?
+            [ ] Onomatopoeia 
+               [ ] Background Noises
+               [ ] Sound Effects
 
 ---
 
-## Consider the Pace 
+## Pace 
     [ ] Are the Scenes Balanced? 
     [ ] Is there Enough Suspense?
 
 ---
 
 ## Revise and Edit your Storyboard
-
     [ ] Make changes based on feedback you.
     [ ] Once Storyboad is Complete Begin Writing your Book!
 
 
 
-## Storyboard Example    
-Description: A little girl who goes on a magical adventure.   
+## Storyboard Title Page Example    
+    [ ] Description: 
+        [ ] A little girl who goes on a magical adventure.   
 
-### Describing the Scene of Your Storyboard
+## Storyboard Scenes
+
 #### Scene 1: 
-[ ] The little girl is sitting in her room, bored. She looks out the window and sees a beautiful bird flying by. She wishes she could fly.
-    [ ] Link to Storyboard.   
-    [ ] Links to Original Images.   
-    [ ] Links to Enhanced Images.
+    [ ] Description: 
+        [ ] The little girl is sitting in her room, bored. She looks out the window and sees a beautiful bird flying by. She wishes she could fly.
+            [ ] Link to Storyboard.   
+            [ ] Links to Original Images.   
+            [ ] Links to Enhanced Images.
 
 ---  
 ### Scene 2: 
-[ ] The little girl falls asleep and dreams that she is a bird. She flies all over the world, seeing amazing things.   
-    [ ] Link to Storyboard.   
-    [ ] Links to Original Images.   
-    [ ] Links to Enhanced Images.
+    [ ] Description: 
+        [ ] The little girl falls asleep and dreams that she is a bird. She flies all over the world, seeing amazing things.   
+            [ ] Link to Storyboard.   
+            [ ] Links to Original Images.   
+            [ ] Links to Enhanced Images.    
 
 ### Scene 3: 
-- The little girl wakes up and is sad that her dream is over. But then she realizes that she can still fly, even if it's just in her imagination.
-- She opens the window and flies away, free as a bird.
-    [ ] Link to Storyboard.   
-    [ ] Links to Original Images.   
-    [ ] Links to Enhanced Images.
+    [ ] Problem: 
+        [ ] The little girl wakes up and is sad that her dream is over. But then she realizes that she can still fly, even if it's just in her imagination.
+        [ ]She opens the window and flies away, free as a bird.
+        [ ] Link to Storyboard.   
+        [ ] Links to Original Images.   
+        [ ] Links to Enhanced Images.
 
 ---
 
-## How to Outline a Children's Book.
-Description: A little girl who goes on a magical adventure.
-[ ] Title:
-    [ ] The Little Girl Who Could Fly
-[ ] Category or Genre:
-    [ ] Fantasy    
-    [ ] Illustration
-[ ] Style of Cartoon:    
-    [ ] Disney:Pixar Style Cartoon. 
-[ ] Color Choice:  
-    [ ] Vibrant Colors
-[ ] Audience Age Range:
-    [ ] 6-10 Year Old Children
-    [ ] Girl's    
-[ ] Main Characters:
-    [ ] Name:
-        [ ] Lily:
-    [ ] Personality Adjectives: 
-        [ ] Curious, Adventurous, 
-        [ ] Appearance Adjectives: 
-        [ ] Little Girl, Cute, Long Curly Brown Hair, Green Eyes, Denim Overalls.
+## Outline
     [ ] Description: 
-        [ ] A curious and adventurous little girl with long curly brown hair, green eyes, and Denim overalls.
-    [ ] Bird:
-        [ ] Name: 
+        [ ] A little girl who goes on a magical adventure.
+    [ ] Title:
+        [ ] The Little Girl Who Could Fly
+    [ ] Category or Genre:
+        [ ] Fantasy    
+    [ ] Illustration
+        [ ] Style of Cartoon:    
+            [ ] Disney:Pixar Style Cartoon. 
+        [ ] Color Choice:  
+            [ ] Vibrant Colors
+    [ ] Audience Age Range:
+        [ ] 6-10 Year Old Children
+        [ ] Girl's     
+    [ ] Main Characters:    
+        [ ] Name:    
+            [ ] Lily:
+        [ ] Personality Adjectives: 
+            [ ] Curious, Adventurous, 
+        [ ] Appearance Adjectives:   
+            [ ] Little Girl, Cute, Long Curly Brown Hair, Green Eyes, Denim Overalls.
+        [ ] Description:  
+            [ ] A curious and adventurous little girl with long curly brown hair, green eyes, and Denim overalls.
+    [ ] Bird:    
+        [ ] Name:   
             [ ] Britton
         [ ] Personality Adjectives: 
             [ ] Wise, Magical, Helper 
         [ ] Appearance Adjectives:    
             [ ] Small, Blue Feathers, Black-beak, White Tail.   
+        [ ] Description: 
+            [ ] A wise and magical blue bird helps Lily on her journey.
+
+### Setting
+    
+[ ] Describe First Setting:    
+    [ ] Adjectives:    
+        [ ] Small House, Wooded        
+        [ ] Name and Description:   
+    [ ] Name:   
+        [ ] Lily's home.   
     [ ] Description: 
-        [ ] A wise and magical blue bird helps Lily on her journey.
+        [ ] Lily's Home is a small house in the woods.
+[ ] Describe the Second Setting:      
+    [ ] Adjectives: 
+        [ ] Magical Forest, Adventurous, Wonderous 
+    [ ] Name and Description.
+        [ ] Name: 
+            [ ] The Magical Forest.
+    [ ] Description:
+        [ ] The Magical Forest: An Adventurous Place Full of Wonder.    
 
-### Setting:
-    [ ] Describe the First Setting:    
-        [ ] Adjectives:
-            [ ] Small House, Wooded        
-        [ ] Name and Description: 
-            [ ] Name: 
-                [ ] Lily's home.
-      [ ] Description: 
-          [ ] Lily's Home is a small house in the woods.
-    [ ] Describe the Second Setting:      
-        [ ] Adjectives: 
-            [ ] Magical Forest, Adventurous, Wonderous 
-        [ ] Name and Description.
-            [ ] Name: 
-                [ ] The Magical Forest.
-     [ ] Description:
-          [ ] The Magical Forest: An Adventurous Place Full of Wonder.
-TKTKTKTKTK - Plot:
-  - **Intro** - What is the Problem?
-    - Lily is bored and restless.
-    - She wishes she could go on an adventure.
-  - **Rising Action** - Confronts the Problem.
-    - One day, Lily meets a bird who tells her that she can fly.
-  - **Climax** - Problem Solved - Dream Comes True:
-    - Lily is ***excited and scared*** at the same time. She has never flown before.
-    - Lily takes a deep breath and jumps off the branch of a tree.
-      - She spreads her arms and flies!
-  - **Falling Action** - Results of Solving the Problem.
-    - Lily flies all over the forest.
-    - She sees amazing things, like a family of deer and a waterfall.
-    - Lily has the time of her life.
-  - **Conclusion** - End the story with a neat finish, possibly prepare for a new book.
-    - At the end of the day, Lily flies back home.
-    - She is tired, but she is also happy.
-    - Lily knows that she can do anything she sets her mind to.
-  - **Moral** - Lesson in the story. 
-    - Anything is possible if you believe in yourself.
-    - Be creative and have fun with it!
+---    
 
-## 2. Structuring a Children's Book
-### Start with a strong opening.
-The first few pages of your book are crucial for grabbing the reader's attention. Introduce your characters and setting, and create a sense of mystery or suspense.
+TKTKTKTKTK 
 
-### Keep the story moving.
-Children have short attention spans, so it's important to keep the story moving forward. There should be a clear beginning, middle, and end, with plenty of action and suspense.
+## Plot:
 
-### Use vivid language and imagery.
-- Children love to use their imaginations, so help them by using ***vivid language*** and ***imagery*** to bring your story to life.
-- Describe the ***sights, sounds, smells, and textures of your setting***,
-- Make your characters come alive with their ***thoughts, feelings, and actions***.
-- Make it fun!
+[ ] Intro:   
+    [ ] What is the Problem?
+        [ ] Lily is bored and restless.
+        [ ] She wishes she could go on an adventure.
+
+[ ] Rising Action: 
+    [ ] Confronts the Problem.
+        [ ] Tne day, Lily meets a bird who tells her that she can fly.
+
+[ ] Climax:
+    [ ] Problem Solved
+        [ ] Dream Comes True
+            [ ] Lily is excited and scared at the same time. 
+                [ ] She has never flown before.
+    [ ] Lily takes a deep breath and jumps off the branch of a tree.
+        [ ] She spreads her arms and flies!
+
+[ ] Falling Action:
+    [ ]Results of Solving the Problem.
+        [ ] Lily flies all over the forest.
+        [ ] She sees amazing things, like a family of deer and a waterfall.
+        [ ] Lily has the time of her life.
+
+[ ] Conclusion:
+    [ ] End the story: 
+        [ ] With a neat finish, 
+        [ ] Possibly prepare for a new book.
+    [ ] At the end of the day, Lily flies back home.
+        [ ] She is tired, but she is also happy.
+        [ ] Lily knows that she can do anything she sets her mind to.
+
+[ ] Moral:
+    [ ] Lesson in the story. 
+        [ ] Anything is possible if you believe in yourself.
+        [ ] Be creative and have fun with it!
+
+---    
+
+## Structure    
+
+[ ] Strong Opening:    
+- The first few pages of your book are crucial for grabbing the reader's attention. 
+    - Introduce your characters and setting. 
+    - Create a sense of mystery or suspense.
+
+[ ] Flow:
+- Children have short attention spans. 
+- It's important to keep the story moving forward. 
+- There should be:
+    - Beginning, 
+    - Middle, & 
+    - End,
+    - Plenty of action and suspense.
+
+[ ] Use vivid language and imagery.
+[ ] Children Love Imagination: 
+    [ ] Use Vivid language & 
+    [ ] High Quality Images & Imagery will bring your story to life.
+
+[ ] Imagery: 
+    [ ] Describe:
+        [ ] Sights 
+        [ ] Sounds 
+        [ ] Smells 
+        [ ] Textures    
+    [ ]Make characters come alive with:    
+        [ ] Thoughts 
+        [ ] Feelings
+        [ ] Actions    
 
 ---
 
