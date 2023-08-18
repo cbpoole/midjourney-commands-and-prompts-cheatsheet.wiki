@@ -11,8 +11,8 @@ Visualizing the story to create unforgettable stories.
 
 #### Description: 
 Prompt: `/imagine` little girl character, multiple poses & expressions, full body perspective, kid's book illustration in disney:pixar style, detailed, cute 6 year old girl, mixed-race, golden skin tone, full-colour, spring-like-curls curls of long brown hair, emerald-green eyes, denim overalls, white plain background --no outlines --s 250 --ar 2560:1080       
-- `--/PREFER OPTION SET` Shiloh    
-- `--/Seed` 990106299    
+- `--/prefer option` Shiloh    
+- `--seed` 990106299    
 
 ---
 
