@@ -4,11 +4,25 @@ Visualizing the story to create unforgettable stories.
 ## Original Images 
 
 ### Shiloh 
-
-
+---
+![image](https://github.com/cbpoole/midjourney-commands-and-prompts-cheatsheet/assets/141541233/bb3b647a-3ac3-45f3-8c01-bc099e2530bf)   
+#### Description: 
+`/imagine` little girl character, multiple poses & expressions, full body perspective, kid's book illustration in disney:pixar style, detailed, cute 6 year old girl, mixed-race, golden skin tone, full-colour, spring-like-curls curls of long brown hair, emerald-green eyes, denim overalls, white plain background --no outlines --s 250 --ar 2560:1080   
+---
+  - --/`PREFER OPTION SET` Shiloh 
+  - --/`Seed` 990106299     
+---
 
 ### Yeseka
-
-![image](https://cdn.midjourney.com/cca84c93-ab9a-4a82-b36a-6f58711d09b3/0_3.png) 
+---
+![0_3](https://github.com/cbpoole/midjourney-commands-and-prompts-cheatsheet/assets/141541233/43a5d7f0-d903-4985-90ad-471e93854cbc)
 #### Description: 
-Chidren's Book Illustration in Disney: PIxar Theme. Imagine Shiloh Grace sitting cross - legged under a giant toadstool in the Enchanted Grove. Her eyes twinkle with mischief as she arranges an array of colorful cups and saucers on a mossy tablecloth. Her wild hair seems to mimic the surrounding flowers, bouncing and swaying in harmony. Shiloh's giggles fill the air as she pours imaginary tea for her whimsical guests - - tiny forest creatures that have gathered around. Each sip is met with exaggerated "yum" expressions, and the Enchanted Grove transforms into a magical tea party wonderland.
+Children's Book illustration of little girl character, multiple poses & expressions, full body perspective:adorable 6 year old girl, copper skin, long flowing dirty-blonde hair, always wearing a night gown, disney:pixar style  
+--- 
+- --/`Prefer Option Set` Yeseka    
+- --seed 1412844406    
+---    
+
+
+
+
