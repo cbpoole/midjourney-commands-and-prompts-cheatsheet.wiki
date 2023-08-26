@@ -14,24 +14,25 @@
 ---   
 
 #### Checklist Book 1:
-[ ] Re-write Chapter 4 based on feedback.
-[ ] Write Chapter 5: Lessons in the Woods
-    - Where forest friends impart life lessons.
-[ ] Write Chapter 6: The Showdown and Make-up    
-    - Where the final confrontation and reconciliation happen.
-[ ] Write Chapter 7: The Return Home     
-    - Where they all return home, having learned important life lessons.
 
-#### Illustrations To-Do: 
-[ ] Outline Chapter 1 Setting and Scenes.
-[ ] Outline Chapter 2 Setting and Scenes
+[ ] Re-write Chapter 4 based on feedback.    
+[ ] Write Chapter 5: Lessons in the Woods `Where forest friends impart life lessons.`    
+[ ] Write Chapter 6: The Showdown and Make-up - `Where the final confrontation and reconciliation happen.`    
+[ ] Write Chapter 7: The Return Home - `Where they all return home, having learned important life lessons.`     
+    
+
+#### Illustrations To-Do:     
+[ ] Outline Chapter 1 Setting and Scenes.         
+[ ] Outline Chapter 2 Setting and Scenes.    
 
 ---
-
+    
 ## Setting and Prompts
 
-### Chapter 1 To-Do
-### Chapter 2 To-Do
+### Chapter 1 
+- To-Do
+### Chapter 2 
+- To-Do
 
 ### Chapter 3: "A Bear of an Issue"
 
