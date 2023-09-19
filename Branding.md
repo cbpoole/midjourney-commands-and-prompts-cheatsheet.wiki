@@ -115,3 +115,23 @@ In essence, these colors aren't just colors. They're the heartbeats of our stori
 | **Footnotes/Annotations**| 12-14          | "Tiny tidbits for the curious cats out there."   |
 | **Page Numbers**        | 10-12          | "Keepin' track, one page at a time."             |
 
+---
+
+### Icons    
+| **Icon Name**                | **Description**                                                                                     | **Potential Source**                                                                                   |
+|------------------------------|-----------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| **Shiloh Icon**              | An icon representing the protagonist, perhaps a silhouette of a girl with a playful pose.            | [Girl Icon on Flaticon](https://www.flaticon.com/free-icon/girl_2912258?term=girl&page=1&position=1)   |
+| **Hoverboard Icon**          | A simple hoverboard design, possibly with motion lines to indicate speed.                           | [Hoverboard Icon on Icons8](https://icons8.com/icon/50131/hoverboard)                                  |
+| **Bear Icon**                | A bear face or a full bear icon, possibly with a playful or mischievous expression.                 | [Bear Icon on Flaticon](https://www.flaticon.com/free-icon/bear_1998776?term=bear&page=1&position=9)   |
+| **Turtle (Tortee) Icon**     | A turtle, possibly with a wise or calm expression.                                                  | [Turtle Icon on Flaticon](https://www.flaticon.com/free-icon/turtle_2912255?term=turtle&page=1&position=1) |
+| **Fish (Finn) Icon**         | A fish icon, possibly with a wise or mystical aura.                                                 | [Fish Icon on Flaticon](https://www.flaticon.com/free-icon/fish_2912256?term=fish&page=1&position=1)   |
+| **Map Icon**                 | An old, rolled-up map or a map with a marked treasure spot.                                         | [Map Icon on Flaticon](https://www.flaticon.com/free-icon/map_709515?term=map&page=1&position=8)       |
+| **Riddle/Book Icon**         | A book or a scroll, representing the riddles and wisdom shared in the story.                        | [Book Icon on Flaticon](https://www.flaticon.com/free-icon/book_2912257?term=book&page=1&position=1)   |
+| **Adventure/Compass Icon**   | A compass pointing towards adventure.                                                               | [Compass Icon on Flaticon](https://www.flaticon.com/free-icon/compass_709512?term=compass&page=1&position=8) |
+| **Friendship/Heart Icon**    | A heart, possibly with two small figures, representing the bond of friendship.                      | [Friendship Icon on Flaticon](https://www.flaticon.com/free-icon/friendship_2912254?term=friendship&page=1&position=1) |
+| **Nature/Leaf Icon**         | A leaf or tree, representing the natural settings of the adventures.                                | [Leaf Icon on Flaticon](https://www.flaticon.com/free-icon/leaf_2912253?term=leaf&page=1&position=1)   |
+| **Mystery/Question Mark Icon** | A question mark, representing the mysteries and riddles in the story.                              | [Question Mark Icon on Flaticon](https://www.flaticon.com/free-icon/question-mark_2912252?term=question%20mark&page=1&position=1) |
+| **Magic/Star Icon**          | A star or a wand, representing the magical elements of the story.                                   | [Star Icon on Flaticon](https://www.flaticon.com/free-icon/star_2912251?term=star&page=1&position=1)   |
+| **Challenge/Mountain Icon**  | A mountain peak, representing the challenges and obstacles faced during the adventures.              | [Mountain Icon on Flaticon](https://www.flaticon.com/free-icon/mountain_2912250?term=mountain&page=1&position=1) |
+
+
