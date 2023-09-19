@@ -40,7 +40,7 @@
 ---
 
 ### Willie Nelson: 
-[ ]( )
+![staysintrouble_maltese_shih_tzu_dancing_hind_legs_begging_for_t_ac9ed025-a2ae-4774-b38f-07b13b864d71](https://github.com/cbpoole/midjourney-commands-and-prompts-cheatsheet/assets/141541233/216ce30e-2d64-4e03-9f3e-fcc9704191ec)
 
 - Willie is Shiloh's dog; a Maltese Shih Tzu who thinks he's more of a princess than a puppy dog. 
 - Appearance: Willie has short curly, white fur and he is about 8 pounds overweight. Ole Willie will eat just about anything, but for some reason his favorite fixin' - funny enough - happens to be paper towels. 
