@@ -1,5 +1,7 @@
 # Scenes and Script
 
+[Prototype](https://www.canva.com/design/DAFvPanhbMQ/VTUj4ilf7Ga8yRt95CSccQ/view?mode=prototype)
+
 ## Cover:
 - **Title**: "The Hoverboard Hootenanny"
 - **Subtitle**: "Spirit of Shiloh Series - Book 1"
