@@ -5,6 +5,11 @@
 **Subtitle**: "Spirit of Shiloh Series - Book 1"
 **Authors**: "by Casey and Shiloh Grace Poole"
 
+---    
+
+![Untitled (2438 × 3075 px)](https://github.com/cbpoole/midjourney-commands-and-prompts-cheatsheet/assets/141541233/00ced16f-60f8-41c8-889a-264b3b43d9f1)
+
+
 ### Blank Page:
 
 ### Blank Page: 
