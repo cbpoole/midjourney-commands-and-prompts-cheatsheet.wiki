@@ -14,8 +14,6 @@
 
 ### Blank Page:
 
-### Blank Page: 
-
 ### Copyright Page: 
 - Insert verbiage to fit copyright in the style of CC SA-BY 4.0 accrediting Shiloh Grace Poole & Casey Poole as authors. Identify links and icons to creative commons using best practices to create. 
 
