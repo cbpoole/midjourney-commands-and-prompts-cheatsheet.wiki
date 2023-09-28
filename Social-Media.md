@@ -100,7 +100,8 @@ Youtube Dimensions 2023
 - Standard: 
     - 1280 x 720px
     - File size limit: 6mb
-    - Video aspect ratio 16:9     
+    - Video aspect ratio 16:9   
+- 8K: 7680 x 4320   
 
 #### Optimal: 
 - 1920 x 1080px:    
