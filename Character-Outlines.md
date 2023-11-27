@@ -64,7 +64,7 @@
 
 --- 
 
-### Tortee the Turtle:    
+### Temperate Turtle:    
 - Appearance: Baby-like snapping turtle with an aged shell. Deep, story-filled eyes.    
 - Origin Story: Hexed to remain young-looking. Outcast with a unique view on life.    
 - Superpower: Crafts riddles from nature. A thinker and tinkerer despite his solitude.     
