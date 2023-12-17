@@ -1,4 +1,10 @@
-# Character Development
+# SpiritofShiloh.com - Coming Soon
+
+Get ready for 'Spirit of Shiloh' – a captivating adventure for kids 6-12! Join Shiloh and friends Yeseka, Mr. Bear, and more for a world of fantasy, action, and magical journeys. Talking animals, magic carpets, and endless fun await. Dive into imagination. Coming soon!
+
+---
+
+## Character Development
 
 ---
 
@@ -49,7 +55,9 @@
 ----
 
 ### I'm Gone Stay: 
-[ ]( )   
+  
+![black_kitten_playing_an_acoustic_guitar-allanadale](https://github.com/cbpoole/midjourney-commands-and-prompts-cheatsheet/assets/141541233/e46c0a53-0b3b-4936-91c0-4b8051cfe4b6)
+
 - Appearance: Mischievous and loyally loveable black kitten with white socks, always ready to pounce into a new adventure or curl up cozily by Shiloh's side.
 - His Story: Named after her Aunt Becky and inspired by Socks from Beverly Cleary's tales. With a dash of Halloween magic, I'm Gone Stay made his grand entrance into Shiloh's world on the rare Blue Moon Halloween of 2020.
 - Superpowers: Loyalty & Playfulness: His true strength lies in his unwavering loyalty to Shiloh. No matter the mischief he gets into, it's always driven by his playful heart and deep bond with his human companion.
@@ -68,6 +76,10 @@
 - Appearance: Baby-like snapping turtle with an aged shell. Deep, story-filled eyes.    
 - Origin Story: Hexed to remain young-looking. Outcast with a unique view on life.    
 - Superpower: Crafts riddles from nature. A thinker and tinkerer despite his solitude.     
+
+---
+
+![Spirit of Shiloh Children’s Book Series (1)](https://github.com/cbpoole/midjourney-commands-and-prompts-cheatsheet/assets/141541233/c5e9b95d-d7ad-4307-a73a-de34d0f61522)
 
 
 
